@@ -1,6 +1,7 @@
 # Italian data plots
 
 A collection of daily plots.
+They display cumulative data over time.
 
 Breakdown of all tests over time.\
 ![Breakdown of total tests](https://raw.githubusercontent.com/simonecid/COVID19_Analysis/master/plots/Italy_FullBreakdown_EN.png)
