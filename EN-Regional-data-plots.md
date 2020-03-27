@@ -1,6 +1,6 @@
 # Regional data plots
 
-A collection of plots. Updates daily at 8PM Rome time./
+A collection of plots. Updates hourly./
 They display cumulative data over time.
 
 ## Breakdown of all tests over time in Lombardia and Veneto

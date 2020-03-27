@@ -1,6 +1,6 @@
 # Grafici dei dati italiani
 
-Grafici aggiornati quotidianamente alle 20./
+Grafici aggiornati ogni ora./
 Il dato mostrato e' cumulativo fino alla data indicata sull'asse x.
 
 ## Scomposizione di tutti i tamponi

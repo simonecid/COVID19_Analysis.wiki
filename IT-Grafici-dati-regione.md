@@ -1,6 +1,6 @@
 # Grafici con dati regionali
 
-Grafici aggiornati quotidianamente alle 20./
+Grafici aggiornati ogni ora./
 Il dato mostrato e' cumulativo fino alla data indicata sull'asse x.
 
 ## Scomposizione di tutti i tamponi in Lombardia e Veneto

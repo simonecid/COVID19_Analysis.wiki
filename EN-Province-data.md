@@ -1,6 +1,6 @@
 # Province data plots
 
-A collection of plots. Updates daily at 8PM Rome time./
+A collection of plots. Updates hourly./
 They display cumulative data over time.\
 
 Provinces under study:

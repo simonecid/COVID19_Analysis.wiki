@@ -1,6 +1,6 @@
 # Grafici dati internazionali
 
-Grafici aggiornati quotidianamente alle 20./
+Grafici aggiornati ogni ora./
 Il dato mostrato e' cumulativo fino alla data indicata sull'asse x.
 
 ## Scomposizione dei test in Cina, Italia e Regno Unito (United Kingdom)
